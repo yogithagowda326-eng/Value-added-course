@@ -1,0 +1,10 @@
+echo "10th standard"
+echo "School name:515 army base workshop high school"
+echo "percentage:89%"
+echo "-------puc------"
+echo "College name:Royale concorde pu college"
+echo "percentage:87%"
+echo "-----------degree----------"
+echo "college name:sri krishna institute of technology"
+echo "Branch:AIML"
+
